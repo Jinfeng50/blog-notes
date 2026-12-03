@@ -1,0 +1,16 @@
+{
+  "python": "3.10.12",
+  "numpy": "1.21.5",
+  "length_m": [
+    1.0,
+    1.0
+  ],
+  "target_velocity_m_s": [
+    0.01,
+    0.0
+  ],
+  "damping_m_per_rad": 0.05,
+  "finite_difference_max_error": 2.8348094704977456e-11,
+  "damped_projector_leak_at_one_degree": 0.007701073707141585,
+  "checks": "FK finite difference, analytical inverse, DLS optimality, singular target, two branches: passed"
+}
