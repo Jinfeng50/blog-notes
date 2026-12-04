@@ -1,5 +1,5 @@
 ---
-title: π0.5 LIBERO 评测复现
+title: π0.5 的 LIBERO 评测复现：环境配置与结果核验
 summary: 在共享 8×A800-80GB 集群上复现 openpi π0.5 官方 LIBERO checkpoint baseline，记录评测协议、命令、结果和踩坑。
 tags:
   - Robotics
@@ -11,7 +11,7 @@ date: 2026-06-10
 comments: true
 ---
 
-# 手把手在共享 A800 集群上跑通 π0.5 LIBERO 评测
+# π0.5 的 LIBERO 评测复现：环境配置与结果核验
 
 > 这篇文章记录我在一台 8×A800-80GB 共享服务器上，复现 Physical Intelligence 开源 openpi 项目中 π0.5 官方 LIBERO checkpoint baseline 的全过程。
 >
