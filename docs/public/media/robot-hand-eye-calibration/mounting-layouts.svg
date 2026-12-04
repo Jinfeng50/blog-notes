@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="620" viewBox="0 0 840 620" role="img" aria-labelledby="title desc">
+  <title id="title">Eye-in-Hand 与 Eye-to-Hand 的固定关系</title>
+  <desc id="desc">上图：相机 C 固定在末端 G，标定板 T 固定于基座 B 所在环境。下图：相机 C 固定于基座 B 所在环境，标定板 T 固定在末端 G。蓝色实线表示固定关系，橙色虚线表示机器人运动关系，灰色点线表示视觉观测。</desc>
+  <rect width="840" height="620" rx="12" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a" text-anchor="middle">
+    <text x="420" y="36" font-size="22" font-weight="600">安装关系示意（连线不表示矩阵方向）</text>
+    <text x="420" y="78" font-size="20">Eye-in-Hand：相机随末端运动</text>
+    <g fill="none" stroke-width="3">
+      <path d="M195 132 H615" stroke="#d97706" stroke-dasharray="10 7"/>
+      <path d="M160 162 V227 M650 162 V227" stroke="#2563eb"/>
+      <path d="M195 257 H615" stroke="#64748b" stroke-dasharray="3 7"/>
+    </g>
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="2">
+      <rect x="75" y="102" width="170" height="60" rx="9"/>
+      <rect x="565" y="102" width="170" height="60" rx="9"/>
+      <rect x="75" y="227" width="170" height="60" rx="9"/>
+      <rect x="565" y="227" width="170" height="60" rx="9"/>
+    </g>
+    <g font-size="19">
+      <text x="160" y="139">基座 B</text><text x="650" y="139">末端 G</text>
+      <text x="160" y="264">标定板 T</text><text x="650" y="264">相机 C</text>
+    </g>
+    <g font-size="16">
+      <text x="405" y="119" fill="#a16207">运动关系：机器人提供</text>
+      <text x="255" y="200" fill="#1d4ed8">固定</text>
+      <text x="555" y="200" fill="#1d4ed8">固定，待求 X</text>
+      <text x="405" y="245" fill="#475569">视觉观测：PnP 提供</text>
+    </g>
+    <path d="M45 315 H795" stroke="#cbd5e1"/>
+    <text x="420" y="355" font-size="20">Eye-to-Hand：相机固定，标定板随末端运动</text>
+    <g fill="none" stroke-width="3">
+      <path d="M195 410 H615" stroke="#d97706" stroke-dasharray="10 7"/>
+      <path d="M160 440 V505 M650 440 V505" stroke="#2563eb"/>
+      <path d="M195 535 H615" stroke="#64748b" stroke-dasharray="3 7"/>
+    </g>
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="2">
+      <rect x="75" y="380" width="170" height="60" rx="9"/>
+      <rect x="565" y="380" width="170" height="60" rx="9"/>
+      <rect x="75" y="505" width="170" height="60" rx="9"/>
+      <rect x="565" y="505" width="170" height="60" rx="9"/>
+    </g>
+    <g font-size="19">
+      <text x="160" y="417">基座 B</text><text x="650" y="417">末端 G</text>
+      <text x="160" y="542">相机 C</text><text x="650" y="542">标定板 T</text>
+    </g>
+    <g font-size="16">
+      <text x="405" y="397" fill="#a16207">运动关系：机器人提供</text>
+      <text x="270" y="478" fill="#1d4ed8">固定，待求 U</text>
+      <text x="555" y="478" fill="#1d4ed8">固定 V</text>
+      <text x="405" y="523" fill="#475569">视觉观测：PnP 提供</text>
+      <text x="420" y="600" fill="#475569">固定指相对位姿不变，不要求直接安装在基座外壳上。</text>
+    </g>
+  </g>
+</svg>
