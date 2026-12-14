@@ -1,0 +1,145 @@
+{
+  "python": "3.10.12",
+  "numpy": "1.21.5",
+  "length_m": [
+    1.0,
+    1.0
+  ],
+  "duration_s": 2.0,
+  "samples": 2001,
+  "max_fk_ik_error_m": 7.021666937153402e-16,
+  "endpoints_m": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      -0.9999999999999999,
+      1.0000000000000002
+    ]
+  ],
+  "time_law": "s=t/T (nonzero endpoint velocities)",
+  "MoveJ": {
+    "length_m": 2.221441411983484,
+    "analytic_m": 2.221441469079183,
+    "deviation_m": 0.4142135623730949,
+    "midpoint_deg": [
+      45.0,
+      90.0
+    ],
+    "velocity_start_mid_end_rad_s": [
+      [
+        0.7853981633974483,
+        0.0
+      ],
+      [
+        0.7853981633974483,
+        0.0
+      ],
+      [
+        0.7853981633974483,
+        0.0
+      ]
+    ],
+    "peak_abs_rad_s": [
+      0.7853981633974483,
+      0.0
+    ],
+    "max_difference_rad_s": 5.373479439185758e-13
+  },
+  "MoveL": {
+    "length_m": 1.9999999999999998,
+    "analytic_m": 2.0,
+    "deviation_m": 8.881784197001252e-16,
+    "midpoint_deg": [
+      29.999999999999993,
+      120.00000000000001
+    ],
+    "velocity_start_mid_end_rad_s": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        -1.0
+      ]
+    ],
+    "peak_abs_rad_s": [
+      1.0861563710175917,
+      1.0
+    ],
+    "max_difference_rad_s": 3.3791830889029484e-07
+  },
+  "profiles": [
+    {
+      "distance_m": 0.3,
+      "limit_m_s": 0.2,
+      "limit_m_s2": 0.4,
+      "peak_m_s": 0.2,
+      "ramp_s": 0.5,
+      "cruise_s": 0.9999999999999998,
+      "total_s": 1.9999999999999998
+    },
+    {
+      "distance_m": 0.04,
+      "limit_m_s": 0.2,
+      "limit_m_s2": 0.4,
+      "peak_m_s": 0.12649110640673517,
+      "ramp_s": 0.3162277660168379,
+      "cruise_s": 0.0,
+      "total_s": 0.6324555320336758
+    },
+    {
+      "distance_m": 0.3,
+      "limit_m_s": 0.4,
+      "limit_m_s2": 0.4,
+      "peak_m_s": 0.34641016151377546,
+      "ramp_s": 0.8660254037844386,
+      "cruise_s": 0.0,
+      "total_s": 1.7320508075688772
+    },
+    {
+      "distance_m": 0.3,
+      "limit_m_s": 0.2,
+      "limit_m_s2": 0.8,
+      "peak_m_s": 0.2,
+      "ramp_s": 0.25,
+      "cruise_s": 1.2499999999999998,
+      "total_s": 1.7499999999999998
+    },
+    {
+      "distance_m": 0.1,
+      "limit_m_s": 0.2,
+      "limit_m_s2": 0.4,
+      "peak_m_s": 0.2,
+      "ramp_s": 0.5,
+      "cruise_s": 0.0,
+      "total_s": 1.0
+    }
+  ],
+  "s_curve": {
+    "end_m": 0.2999999999999999,
+    "duration_s": 2.25,
+    "jerk_limit_m_s3": 1.6
+  },
+  "corner": [
+    {
+      "radius_m": 0.005,
+      "offset_m": 0.0020710678118654757,
+      "speed_bound_m_s": 0.1,
+      "normal_at_0_2_m_s2": 8.000000000000002
+    },
+    {
+      "radius_m": 0.02,
+      "offset_m": 0.008284271247461903,
+      "speed_bound_m_s": 0.2,
+      "normal_at_0_2_m_s2": 2.0000000000000004
+    }
+  ],
+  "checks": "passed"
+}
